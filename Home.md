@@ -6,9 +6,16 @@ O projeto busca construir uma plataforma online de gestão de aluguel de imóvei
 
 ## Diagrama de Caso de Uso
 
+![image](https://github.com/user-attachments/assets/c6657dc6-aa21-47f7-a116-eb5628e0eedc)
+
 ## Arquitetura do Sistema
 
+![image](https://github.com/user-attachments/assets/4538b095-a5c7-406f-85c2-dc7027f6de1b)
+
 ## Modelo Lógico
+
+![image](https://github.com/user-attachments/assets/968ca660-2629-48aa-84b4-7f7fdfa2c5a0)
+
 
 ## Tecnologias Utilizadas
 - Spring Boot
