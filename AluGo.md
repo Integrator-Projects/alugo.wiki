@@ -9,8 +9,8 @@ O projeto busca construir uma plataforma online de gestão de aluguel de imóvei
 ![image](https://github.com/user-attachments/assets/c6657dc6-aa21-47f7-a116-eb5628e0eedc)
 
 ## Arquitetura do Sistema
-![arquitetura-alugo](https://github.com/user-attachments/assets/721fa00d-3229-4a7d-8fe2-ee881df6b0c6)
 
+![arquitetura-alugo](https://github.com/user-attachments/assets/a1ed5979-bf55-4af1-a47c-bdc8655715be)
 
 ## Modelo Lógico
 
