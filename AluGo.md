@@ -27,3 +27,17 @@ O objetivo do projeto é criar uma plataforma digital que simplifique a administ
 - AWS e S3
 - Next.js
 - Junit, Mockito, Cypress
+
+## Planejamento do Projeto
+
+1. Divisão de responsabilidades da equipe
+
+A equipe foi organizada para otimizar as tarefas e garantir o progresso eficiente do projeto:
+
+- **Documentação e Planejamento Acadêmico**: Uma integrante foi responsável por toda a documentação do sistema, incluindo a elaboração de casos de testes, relatórios e tabelas. Como também por atender às exigências acadêmicas relacionadas à criação de documentação de testes de software, gestão do ciclo de vida do projeto e análise dos sistemas corporativos envolvidos.
+- **Desenvolvimento Back-end**: A segunda integrante ficou responsável pela implementação do sistema, atuando diretamente na parte backend do projeto. Ela garantiu a construção da lógica e das funcionalidades, implementando a arquitetura necessária para o correto funcionamento do sistema.
+- **Colaboração**: Todas as integrantes participaram de reuniões periódicas para alinhamento das atividades, discussão de ajustes necessários e implementação de soluções. A ideia inicial do sistema foi formulada pela desenvolvedora backend, refletindo a colaboração ativa entre as partes envolvidas desde o início do projeto.
+
+2. Metodologia de trabalho
+
+A equipe seguiu uma abordagem colaborativa, com uma clara divisão de responsabilidades e reuniões para promover alinhamento do sistema. Cada integrante focou em sua área específica, mas todas participaram das decisões do projeto, garantindo que a teoria e a prática estivessem integradas. Essa metodologia de trabalho promoveu a eficiência na execução e no desenvolvimento das soluções propostas
