@@ -18,7 +18,6 @@ Avaliam o funcionamento correto de cada função ou método em separado (CRUD pa
     
     https://docs.google.com/spreadsheets/d/1LxXQaqdLtcF_ZK83kjNYfeyhUwulsl9KGHsg9y9d1Gg/edit?usp=sharing
     
-    - Evidências de execução dos testes, como relatórios de ferramentas (ex.: cobertura de testes com Pytest, Jest, etc.).
     - Processo de seleção dos dados de teste:
     
     Na etapa inicial do projeto, as técnicas de teste funcional e estrutural orientaram a escolha dos dados de teste. As técnicas de análise de valor limite e classe de equivalência foram empregadas nos testes funcionais para identificar os casos de teste mais representativos para validar as funcionalidades implementadas. No teste estrutural, utilizou-se a ferramenta coverage para monitorar a cobertura do código, garantindo que todos os trajetos cruciais fossem verificados.
@@ -41,6 +40,8 @@ Avaliam o funcionamento correto de cada função ou método em separado (CRUD pa
 ### Relatório de Resultados Parciais
 
 1. Resultados obtidos nos testes realizados (taxa de sucesso/falha).
+2. Evidências de execução dos testes, como relatórios de ferramentas (ex.: cobertura de testes com Pytest, Jest, etc.).
+
 
 ![image](https://github.com/user-attachments/assets/b1b6da2a-99c4-4424-9cfb-2bc34db6006f)
 
@@ -49,6 +50,6 @@ Avaliam o funcionamento correto de cada função ou método em separado (CRUD pa
 ![image](https://github.com/user-attachments/assets/006bc9b9-f724-4787-8203-ca7ae38a3648)
 
 
-2. Lições aprendidas na etapa inicial.
+3. Lições aprendidas na etapa inicial.
 
 É crucial a fase de testes de software para garantir a qualidade e o funcionamento do sistema. 
