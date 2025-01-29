@@ -1,8 +1,8 @@
 ## Visão Geral
-A gestão de propriedades no ramo imobiliário se depara com desafios como processos ineficazes, questões comumente ligadas a técnicas manuais ou instrumentos ultrapassados. Para lidar com esses obstáculos, foi criado um sistema que combina funções em uma plataforma unificada, garantindo maior rapidez nas operações. A solução possibilita a administração de propriedades e contratos de maneira organizada, como também otimizar a procura por propriedades. O sistema facilita a administração de imóveis, proporcionando mais facilidade e eficácia.
+A gestão de propriedades no ramo imobiliário se depara com desafios como processos ineficazes, questões comumente ligadas a técnicas manuais ou instrumentos ultrapassados. Para lidar com esses obstáculos, foi criado um sistema que combina funções em uma plataforma unificada, garantindo maior rapidez nas operações. A solução possibilita a administração de propriedades e contratos de maneira organizada, como também facilitar o gerenciamento de fila de espera de novos inquilinos.
 
 ## Objetivos
-O objetivo do projeto é criar uma plataforma digital que simplifique a administração de propriedades, contratos e inquilinos, diminuindo a necessidade de trabalho manual e falhas administrativas. O sistema unifica procedimentos em um único local, proporciona ferramentas intuitivas para registro e pesquisa de informações, gerencia a procura com uma lista de espera para locatários e oferece uma solução web acessível para diversos tipos de usuários.
+O objetivo do projeto é criar uma plataforma online que simplifique a administração de propriedades, contratos e inquilinos, diminuindo a necessidade de trabalho manual e falhas administrativas. O sistema unifica procedimentos em um único local, proporciona ferramentas intuitivas para registro de informações, gerencia lista de espera para locatários e oferece uma solução web acessível para donos de imóveis.
 
 ## Diagrama de Caso de Uso
 
@@ -10,7 +10,8 @@ O objetivo do projeto é criar uma plataforma digital que simplifique a administ
 
 ## Arquitetura do Sistema
 
-![arquitetura-alugo](https://github.com/user-attachments/assets/a1ed5979-bf55-4af1-a47c-bdc8655715be)
+![arquitetura-alugo drawio](https://github.com/user-attachments/assets/63e685b5-0ee8-4db0-aac5-5c767c6cc91d)
+
 
 ## Modelo Lógico
 
@@ -18,15 +19,49 @@ O objetivo do projeto é criar uma plataforma digital que simplifique a administ
 
 
 ## Tecnologias Utilizadas
-- Spring Boot
+- Spring Boot 
+
+Spring Boot é um framework Java que proporciona escalabilidade e segurança.
+
 - Django (Microsserviço)
+
+Framework produtivo e familiar aos membros da equipe.
+
 - RabbitMQ
+
+Broker de mensageria Open Source utilizado para comunicação assíncrona com o Microsserviço em Django e envio de emails de convite de usuários.
+
 - Keycloak
+
+Serviço robusto de autenticação, autorização e gerenciamento de usuários. Permite usar técnicas como SSO e outros recursos já prontos e implementados.
+
 - Docker
+
+Ferramenta de virtualização de serviços (containers) que permite executar a aplicação em um ambiente isolado e facilita o deploy.
+
 - Grafana
-- AWS e S3
+
+Ferramenta de monitoramento de operações para o banco de dados. 
+
+- AWS (EC2)
+
+Serviço em nuvem para executar a aplicação e fornecer acesso aos usuários. 
+
+- Mini io
+
+Bucket para armazenar arquivos estáticos. No caso do AluGO, será utilizado para armazenar os arquivos de contrato que o usuário enviar.
+
 - Next.js
+
+Framework front end robusto para desenvolvimento de aplicações performáticas, dinâmicas e escaláveis.
+
 - Junit, Mockito, Cypress
+
+Ferramentas de testes que permitem aumentar a qualidade do sistema desenvolvido
+
+## Estratégia de implementação do Microsserviço
+
+O sistema irá possuir um microsserviço implementado em Django que será responsável pelo processamento de arquivos. O sistema poderá receber contratos preenchidos manualmente ou digitados. O microsserviço deverá ser capaz de ler o contrato, extraindo informações do inquilino e enviar como resposta um json com os dados do inquilino que será cadastrado no sistema principal. Por ser uma operação assíncrona, será utilizado o RabbitMQ para comunicação entre a aplicação principal e o microsserviço.  
 
 ## Planejamento do Projeto
 
