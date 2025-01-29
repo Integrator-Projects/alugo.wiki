@@ -1,6 +1,6 @@
 ### Plano de Teste
 
-https://docs.google.com/spreadsheets/d/1LxXQaqdLtcF_ZK83kjNYfeyhUwulsl9KGHsg9y9d1Gg/edit?gid=1347703780#gid=1347703780
+https://docs.google.com/document/d/1HZmfRe2p58fqLmSDN2ZG5MR5YxHcFfp5inqqtHJ012M/edit?usp=sharing
 
 1. Ferramentas a serem utilizadas.
 - **JUnit**: Ferramenta para a criação e execução de testes unitários.
@@ -16,7 +16,7 @@ Avaliam o funcionamento correto de cada função ou método em separado (CRUD pa
 3. Casos de teste;  
     - Criação de casos de teste unitário para as funcionalidades implementadas.
     
-    https://docs.google.com/spreadsheets/d/1LxXQaqdLtcF_ZK83kjNYfeyhUwulsl9KGHsg9y9d1Gg/edit?gid=0#gid=0
+    https://docs.google.com/spreadsheets/d/1LxXQaqdLtcF_ZK83kjNYfeyhUwulsl9KGHsg9y9d1Gg/edit?usp=sharing
     
     - Evidências de execução dos testes, como relatórios de ferramentas (ex.: cobertura de testes com Pytest, Jest, etc.).
     - Processo de seleção dos dados de teste:
@@ -42,7 +42,7 @@ Avaliam o funcionamento correto de cada função ou método em separado (CRUD pa
 
 1. Resultados obtidos nos testes realizados (taxa de sucesso/falha).
 
-![image](https://github.com/user-attachments/assets/ee37b1f4-affd-474d-9432-e5ab42922742)
+![image](https://github.com/user-attachments/assets/b1b6da2a-99c4-4424-9cfb-2bc34db6006f)
 
 ![image](https://github.com/user-attachments/assets/20b60b5d-6c79-4d43-b287-b3cf54e91986)
 
