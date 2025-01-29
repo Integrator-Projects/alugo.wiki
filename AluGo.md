@@ -76,3 +76,5 @@ A equipe foi organizada para otimizar as tarefas e garantir o progresso eficient
 2. Metodologia de trabalho
 
 A equipe seguiu uma abordagem colaborativa, com uma clara divisão de responsabilidades e reuniões para promover alinhamento do sistema. Cada integrante focou em sua área específica, mas todas participaram das decisões do projeto, garantindo que a teoria e a prática estivessem integradas. Essa metodologia de trabalho promoveu a eficiência na execução e no desenvolvimento das soluções propostas
+
+Durante o desenvolvimento, foi utilizado a metodologia kanban para gerenciamento das atividades e o Git Flow para versionamento de código.
