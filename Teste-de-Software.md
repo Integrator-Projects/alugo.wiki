@@ -42,12 +42,13 @@ Avaliam o funcionamento correto de cada função ou método em separado (CRUD pa
 
 1. Resultados obtidos nos testes realizados (taxa de sucesso/falha).
 
-https://docs.google.com/spreadsheets/d/1LxXQaqdLtcF_ZK83kjNYfeyhUwulsl9KGHsg9y9d1Gg/edit?gid=596594124#gid=596594124
+![image](https://github.com/user-attachments/assets/ee37b1f4-affd-474d-9432-e5ab42922742)
+
+![image](https://github.com/user-attachments/assets/20b60b5d-6c79-4d43-b287-b3cf54e91986)
+
+![image](https://github.com/user-attachments/assets/006bc9b9-f724-4787-8203-ca7ae38a3648)
+
 
 2. Lições aprendidas na etapa inicial.
 
-É crucial a fase de testes de software para garantir a qualidade e o funcionamento do sistema. As lições principais abrangem:
-
-- Valor da Estabilidade no Planejamento: Assegurar o funcionamento adequado das funções relacionadas à administração de imóveis.
-- Exames de Usabilidade: Fundamentais para a adesão ao sistema, particularmente em sistemas intrincados como os de administração de imóveis.
-- Testes de Performance: Essenciais para assegurar respostas ágeis, uma vez que sistemas imobiliários manipulam grandes quantidades de dados.
+É crucial a fase de testes de software para garantir a qualidade e o funcionamento do sistema. 
