@@ -8,10 +8,6 @@ O objetivo do projeto é criar uma plataforma online que simplifique a administr
 
 ![image](https://github.com/user-attachments/assets/c6657dc6-aa21-47f7-a116-eb5628e0eedc)
 
-## Arquitetura do Sistema
-
-![arquitetura-alugo drawio](https://github.com/user-attachments/assets/63e685b5-0ee8-4db0-aac5-5c767c6cc91d)
-
 
 ## Modelo Lógico
 
@@ -23,17 +19,9 @@ O objetivo do projeto é criar uma plataforma online que simplifique a administr
 
 Spring Boot é um framework Java que proporciona escalabilidade e segurança.
 
-- Django (Microsserviço)
+- SQS
 
-Framework produtivo e familiar aos membros da equipe.
-
-- RabbitMQ
-
-Broker de mensageria Open Source utilizado para comunicação assíncrona com o Microsserviço em Django e envio de emails de convite de usuários.
-
-- Keycloak
-
-Serviço robusto de autenticação, autorização e gerenciamento de usuários. Permite usar técnicas como SSO e outros recursos já prontos e implementados.
+Broker de mensageria para envio de emails de convite de usuários.
 
 - Docker
 
